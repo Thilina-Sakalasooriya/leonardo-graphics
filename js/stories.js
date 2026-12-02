@@ -427,8 +427,8 @@ window.PORTFOLIO_STORIES = [
     "deck": "Print and packaging label designs that stand out on the shelf.",
     "author": "Thilina",
     "date": "2026",
-    "readTime": "1 project",
-    "image": "assets/images/Product Labels/story-02.webp",
+    "readTime": "8 items",
+    "image": "assets/images/Product Labels/_kadurasa_Treackle/final output.webp",
     "imageAlt": "Product label design",
     "group": "work",
     "blocks": [
@@ -439,6 +439,48 @@ window.PORTFOLIO_STORIES = [
       {
         "type": "p",
         "text": "Each label balances information, brand character, and print craft so the product feels considered before it is even picked up."
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Product Labels/_kadurasa_Treackle/label.webp",
+        "alt": "Product Labels - label",
+        "caption": "label"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Product Labels/_moonlight/final product in display.webp",
+        "alt": "Product Labels - final product in display",
+        "caption": "final product in display"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Product Labels/_moonlight/final_product.webp",
+        "alt": "Product Labels - final_product",
+        "caption": "final_product"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Product Labels/_moonlight/side.webp",
+        "alt": "Product Labels - side",
+        "caption": "side"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Product Labels/_moonlight/top.webp",
+        "alt": "Product Labels - top",
+        "caption": "top"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Product Labels/_soap/card1.webp",
+        "alt": "Product Labels - card1",
+        "caption": "card1"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Product Labels/_soap/card2.webp",
+        "alt": "Product Labels - card2",
+        "caption": "card2"
       },
       {
         "type": "h2",
