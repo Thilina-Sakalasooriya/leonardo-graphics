@@ -8,7 +8,7 @@ window.PORTFOLIO_STORIES = [
     author: 'Thilina',
     date: '12 January 2026',
     readTime: '8 min read',
-    image: 'assets/images/story-01.webp',
+    image: 'assets/images/Social Posts/story-01.webp',
     imageAlt: 'Editorial composition from the Leonardo studio archive',
     blocks: [
       { type: 'lead', text: 'There is a moment in every project when the work stops being a brief and starts being a picture. It rarely arrives all at once. It appears in the margin of a sketchbook, in a colour that feels almost right, in the decision to move one element a fraction of a millimetre to the left.' },
