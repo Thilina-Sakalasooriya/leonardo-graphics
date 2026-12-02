@@ -274,7 +274,7 @@
     images.forEach((src, i) => {
       const img = document.createElement("img");
       img.className = "slide" + (i === 0 ? " is-active" : "");
-      img.src = src;
+      img.src = encodeURI(src);
       img.alt = `${label} image ${i + 1}`;
       img.loading = containerIndex < 2 && i === 0 ? "eager" : "lazy";
       img.decoding = "async";
