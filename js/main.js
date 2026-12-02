@@ -234,6 +234,97 @@
     contextTapeTimer = window.setTimeout(() => contextTape.classList.remove("is-visible"), 1500);
   });
 
+  const slideshowManifest = {
+    "assets/images/Social Posts": [
+      "assets/images/Social Posts/story-01.webp",
+      "assets/images/Social Posts/_karate_posts/Black Diamond.webp",
+      "assets/images/Social Posts/_karate_posts/KARATEGI TOKAIDO KUMITE MASTER K1 REVERSIBLE.webp",
+      "assets/images/Social Posts/_karate_posts/Shureido Kaminari X.webp",
+      "assets/images/Social Posts/_karate_posts/Shureido NW 3.webp",
+      "assets/images/Social Posts/_karate_posts/Shureido WAZA.webp",
+      "assets/images/Social Posts/_karate_posts/Smai Kumate Gi.webp",
+      "assets/images/Social Posts/_karate_posts/Tokaido Kata.webp",
+      "assets/images/Social Posts/_karate_posts/Zero Gravity.webp"
+    ],
+    "assets/images/Product Labels": [
+      "assets/images/Product Labels/story-02.webp"
+    ],
+    "assets/images/Banners": [
+      "assets/images/Banners/story-03.webp"
+    ],
+    "assets/images/Wedding Cards": [
+      "assets/images/Wedding Cards/story-04.webp"
+    ],
+    "assets/images/Brand Details": [
+      "assets/images/Brand Details/story-05.webp"
+    ],
+    "assets/images/Digital Graphics": [
+      "assets/images/Digital Graphics/story-06.webp"
+    ]
+  };
+
+  document.querySelectorAll(".work-slideshow[data-folder]").forEach((container, containerIndex) => {
+    const folder = container.dataset.folder;
+    const images = slideshowManifest[folder] || [];
+    if (!images.length) return;
+
+    const label = container.getAttribute("aria-label") || "Slideshow";
+    const marker = container.querySelector("i");
+
+    images.forEach((src, i) => {
+      const img = document.createElement("img");
+      img.className = "slide" + (i === 0 ? " is-active" : "");
+      img.src = src;
+      img.alt = `${label} image ${i + 1}`;
+      img.loading = containerIndex < 2 && i === 0 ? "eager" : "lazy";
+      img.decoding = "async";
+      container.insertBefore(img, marker);
+    });
+
+    if (images.length < 2 || reducedMotion) return;
+
+    let current = 0;
+    let timer = 0;
+    const slides = [...container.querySelectorAll(".slide")];
+    const interval = 3200 + (containerIndex % 3) * 350;
+
+    const show = (next) => {
+      slides[current].classList.remove("is-active");
+      current = next;
+      slides[current].classList.add("is-active");
+    };
+
+    const start = () => {
+      clearInterval(timer);
+      timer = window.setInterval(() => show((current + 1) % slides.length), interval);
+    };
+
+    const stop = () => {
+      clearInterval(timer);
+      timer = 0;
+    };
+
+    const card = container.closest(".work-card");
+    if (card) {
+      card.addEventListener("mouseenter", stop);
+      card.addEventListener("mouseleave", start);
+      card.addEventListener("focusin", stop);
+      card.addEventListener("focusout", start);
+    }
+
+    if ("IntersectionObserver" in window) {
+      const vis = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) start();
+          else stop();
+        });
+      }, { threshold: 0.2 });
+      vis.observe(container);
+    } else {
+      start();
+    }
+  });
+
   const year = document.getElementById("year");
   if (year) year.textContent = String(new Date().getFullYear());
 })();
