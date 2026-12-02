@@ -281,11 +281,16 @@
       container.insertBefore(img, marker);
     });
 
-    if (images.length < 2 || reducedMotion) return;
+    const slides = [...container.querySelectorAll(".slide")];
+    if (reducedMotion) return;
+    if (slides.length < 2) {
+      // Single image: keep subtle drift animation
+      slides[0].style.animation = 'slideDrift 8s ease-in-out infinite alternate';
+      return;
+    }
 
     let current = 0;
     let timer = 0;
-    const slides = [...container.querySelectorAll(".slide")];
     const interval = 3200 + (containerIndex % 3) * 350;
 
     const show = (next) => {
