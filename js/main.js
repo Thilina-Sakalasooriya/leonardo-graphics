@@ -283,7 +283,14 @@
       "assets/images/Social Posts/_promotional_posts/POST_PRO.webp"
     ],
     "assets/images/Product Labels": [
-      "assets/images/Product Labels/story-02.webp"
+      "assets/images/Product Labels/_kadurasa_Treackle/final output.webp",
+      "assets/images/Product Labels/_kadurasa_Treackle/label.webp",
+      "assets/images/Product Labels/_moonlight/final product in display.webp",
+      "assets/images/Product Labels/_moonlight/final_product.webp",
+      "assets/images/Product Labels/_moonlight/side.webp",
+      "assets/images/Product Labels/_moonlight/top.webp",
+      "assets/images/Product Labels/_soap/card1.webp",
+      "assets/images/Product Labels/_soap/card2.webp"
     ],
     "assets/images/Banners": [
       "assets/images/Banners/story-03.webp"
@@ -307,6 +314,7 @@
     const label = container.getAttribute("aria-label") || "Slideshow";
     const marker = container.querySelector("i");
 
+    const colorMap = window.SLIDESHOW_COLORS || {};
     images.forEach((src, i) => {
       const img = document.createElement("img");
       img.className = "slide" + (i === 0 ? " is-active" : "");
@@ -314,6 +322,8 @@
       img.alt = `${label} image ${i + 1}`;
       img.loading = containerIndex < 2 && i === 0 ? "eager" : "lazy";
       img.decoding = "async";
+      const bg = colorMap[src];
+      if (bg) img.style.backgroundColor = bg;
       container.insertBefore(img, marker);
     });
 
