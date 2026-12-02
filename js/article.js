@@ -4,6 +4,58 @@
 
   var params = new URLSearchParams(window.location.search);
   var requested = params.get('id');
+
+  // Special landing: social-posts shows sub-category grid
+  if (requested === 'social-posts') {
+    var subStories = stories.filter(function (s) { return s.group === 'social-posts'; });
+    var first = subStories[0] || stories[0];
+    document.title = 'Social Posts — LEONARDO';
+    var metaEl = document.querySelector('meta[name="description"]');
+    if (metaEl) metaEl.setAttribute('content', 'Social media post collections by Leonardo Graphics & Artworks.');
+    var byId0 = function(id){ return document.getElementById(id); };
+    var setText0 = function(id,v){ var el=byId0(id); if(el) el.textContent=v; };
+    setText0('article-category', 'Social Posts');
+    setText0('article-issue', 'Collections');
+    setText0('article-number', subStories.length + ' collections');
+    setText0('article-title', 'Social Posts');
+    setText0('article-deck', 'Explore social media post collections — each subfolder is its own story.');
+    setText0('article-author', 'Thilina');
+    setText0('article-date', '2026');
+    setText0('article-time', subStories.length + ' collections');
+    var hero0 = byId0('article-image');
+    if (hero0 && first) { hero0.src = first.image; hero0.alt = 'Social Posts'; }
+    setText0('article-image-caption', 'Social media post collections');
+    var body0 = byId0('article-body');
+    var toc0 = byId0('article-toc');
+    if (toc0) toc0.style.display = 'none';
+    if (body0) {
+      body0.innerHTML = '';
+      var lead = document.createElement('p'); lead.className = 'article-lead'; lead.textContent = 'Browse social post collections by category. Each folder has its own story and gallery.'; body0.appendChild(lead);
+      var gridWrap = document.createElement('div'); gridWrap.className = 'work-grid journal-grid'; gridWrap.style.marginTop = '24px';
+      subStories.forEach(function (s, i) {
+        var a = document.createElement('a'); a.className = 'work-card journal-card reveal is-visible'; a.href = 'story.html?id=' + encodeURIComponent(s.id);
+        var art = document.createElement('div'); art.className = 'work-art';
+        var img = document.createElement('img'); img.src = s.image; img.alt = s.title; img.loading = 'lazy'; img.style.width='100%'; img.style.height='100%'; img.style.objectFit='contain';
+        var badge = document.createElement('i'); badge.textContent = s.number;
+        art.appendChild(img); art.appendChild(badge);
+        var info = document.createElement('div'); info.className = 'work-info';
+        var h3 = document.createElement('h3'); h3.textContent = s.title;
+        var p = document.createElement('p'); p.textContent = s.readTime.toUpperCase();
+        var ar = document.createElement('span'); ar.className = 'arrow'; ar.textContent = '↗';
+        info.appendChild(h3); info.appendChild(p); info.appendChild(ar);
+        a.appendChild(art); a.appendChild(info);
+        gridWrap.appendChild(a);
+      });
+      body0.appendChild(gridWrap);
+    }
+    var next0 = byId0('next-story'); if (next0) { var nsub = stories.find(function(s){return s.group==='work';}); if(nsub){ next0.href='story.html?id='+encodeURIComponent(nsub.id); setText0('next-title', nsub.title); } }
+    var rel0 = byId0('related-grid');
+    if (rel0) { subStories.slice(0,3).forEach(function(item){ var card=document.createElement('a'); card.className='related-card'; card.href='story.html?id='+encodeURIComponent(item.id); var iw=document.createElement('div'); iw.className='related-image'; var im=document.createElement('img'); im.src=item.image; im.alt=item.imageAlt; im.loading='lazy'; iw.appendChild(im); card.appendChild(iw); var meta=document.createElement('p'); meta.className='story-meta'; meta.textContent=item.category+' · '+item.readTime; card.appendChild(meta); var h=document.createElement('h3'); h.textContent=item.title; card.appendChild(h); rel0.appendChild(card); }); }
+    var copyBtn0 = byId0('copy-link');
+    if (copyBtn0) { copyBtn0.addEventListener('click', function(){ var lbl=copyBtn0.innerHTML; if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(window.location.href).then(function(){copyBtn0.textContent='Link copied ✓'; setTimeout(function(){copyBtn0.innerHTML=lbl;},2200);});} }); }
+    return;
+  }
+
   var index = stories.findIndex(function (story) { return story.id === requested; });
   if (index === -1) index = 0;
   var story = stories[index];

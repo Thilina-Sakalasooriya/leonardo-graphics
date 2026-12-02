@@ -1,145 +1,577 @@
 window.PORTFOLIO_STORIES = [
   {
-    id: 'the-art-of-seeing',
-    number: '01',
-    category: 'Craft',
-    title: 'The Art of Seeing More',
-    deck: 'How an idea becomes an image — and why the best designs are the ones that leave room to breathe.',
-    author: 'Thilina',
-    date: '12 January 2026',
-    readTime: '8 min read',
-    image: 'assets/images/Social Posts/story-01.webp',
-    imageAlt: 'Editorial composition from the Leonardo studio archive',
-    blocks: [
-      { type: 'lead', text: 'There is a moment in every project when the work stops being a brief and starts being a picture. It rarely arrives all at once. It appears in the margin of a sketchbook, in a colour that feels almost right, in the decision to move one element a fraction of a millimetre to the left.' },
-      { type: 'p', text: 'At Leonardo Graphics & Artworks, we have learned to protect that moment. The studio is built around it: fewer simultaneous projects, longer conversations, and a willingness to sit with an idea before asking it to perform. What follows is not a method for making things faster. It is a way of noticing more.' },
-      { type: 'h2', text: 'Look before you make' },
-      { type: 'p', text: 'The instinct in a design studio is to produce. A client asks for a post, a card, a label, and the hands start moving before the eyes have finished looking. But the most useful question is always the quietest one: what is this actually meant to feel like in someone else’s hands?' },
-      { type: 'quote', text: 'Seeing is not a passive act. It is the first and most important part of the making.', cite: 'Studio note, 2026' },
-      { type: 'p', text: 'That question changes everything. A visiting card is no longer a rectangle of information; it becomes a small piece of architecture. A social post is no longer a square to be filled; it becomes a pause in someone’s day. The format stays the same, but the intention behind it does not.' },
-      { type: 'image', src: 'assets/images/story-05.webp', alt: 'A sequence of studio designs', caption: 'From the archive: a sequence of studies in balance and repetition.' },
-      { type: 'h2', text: 'The value of one good decision' },
-      { type: 'p', text: 'Restraint is often mistaken for simplicity. It is not. Simplicity can be accidental; restraint is chosen. It means making twenty versions and keeping the one that says the most with the least. It means understanding which details deserve attention and which are simply asking for it.' },
-      { type: 'list', items: ['Begin with the feeling, not the format.', 'Remove one thing before adding another.', 'Test every idea at the size it will actually be seen.', 'Let the work rest overnight before deciding.'] },
-      { type: 'p', text: 'Each of those habits is small. Together they form a way of working that is more careful, more human, and far more likely to produce something that lasts beyond the season in which it was made.' },
-      { type: 'h2', text: 'Room to breathe' },
-      { type: 'p', text: 'The space around a thing is part of the thing. This is as true of a headline on a page as it is of silence in a conversation. Our work uses generous margins, deliberate pauses and a narrow vocabulary of colour so that what matters can be found immediately.' },
-      { type: 'p', text: 'When a design feels effortless, it is usually because someone worked very hard to make the effort invisible. That is the art of seeing more: noticing what can be taken away until what remains feels inevitable.' }
+    "id": "blue-biz-posts",
+    "number": "01",
+    "category": "Social Posts",
+    "title": "Blue Biz Posts",
+    "deck": "Social media post designs from the blue biz posts collection.",
+    "author": "Thilina",
+    "date": "2026",
+    "readTime": "4 posts",
+    "image": "assets/images/Social Posts/_blue_biz_potsts/NEW POST.webp",
+    "imageAlt": "Blue Biz Posts",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "A collection of blue biz posts designed for social media - bold, clear, and built to stop the scroll."
+      },
+      {
+        "type": "p",
+        "text": "Each post in this set was crafted to carry a consistent visual identity while giving every piece its own moment."
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_blue_biz_potsts/POST-03.webp",
+        "alt": "Blue Biz Posts - POST-03",
+        "caption": "POST-03"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_blue_biz_potsts/POST.webp",
+        "alt": "Blue Biz Posts - POST",
+        "caption": "POST"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_blue_biz_potsts/POST_02.webp",
+        "alt": "Blue Biz Posts - POST_02",
+        "caption": "POST_02"
+      },
+      {
+        "type": "h2",
+        "text": "Designed for impact"
+      },
+      {
+        "type": "p",
+        "text": "From composition to typography, every detail is tuned for quick recognition and lasting impression across social feeds."
+      }
+    ],
+    "group": "social-posts"
+  },
+  {
+    "id": "class-posts",
+    "number": "02",
+    "category": "Social Posts",
+    "title": "Class Posts",
+    "deck": "Social media post designs from the class posts collection.",
+    "author": "Thilina",
+    "date": "2026",
+    "readTime": "5 posts",
+    "image": "assets/images/Social Posts/_class_posts/6.webp",
+    "imageAlt": "Class Posts",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "A collection of class posts designed for social media - bold, clear, and built to stop the scroll."
+      },
+      {
+        "type": "p",
+        "text": "Each post in this set was crafted to carry a consistent visual identity while giving every piece its own moment."
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_class_posts/POST_2.webp",
+        "alt": "Class Posts - POST_2",
+        "caption": "POST_2"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_class_posts/POST_3.webp",
+        "alt": "Class Posts - POST_3",
+        "caption": "POST_3"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_class_posts/post.webp",
+        "alt": "Class Posts - post",
+        "caption": "post"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_class_posts/post_4.webp",
+        "alt": "Class Posts - post_4",
+        "caption": "post_4"
+      },
+      {
+        "type": "h2",
+        "text": "Designed for impact"
+      },
+      {
+        "type": "p",
+        "text": "From composition to typography, every detail is tuned for quick recognition and lasting impression across social feeds."
+      }
+    ],
+    "group": "social-posts"
+  },
+  {
+    "id": "greeting-posts",
+    "number": "03",
+    "category": "Social Posts",
+    "title": "Greeting Posts",
+    "deck": "Social media post designs from the greeting posts collection.",
+    "author": "Thilina",
+    "date": "2026",
+    "readTime": "3 posts",
+    "image": "assets/images/Social Posts/_greeting_posts/wish (1).webp",
+    "imageAlt": "Greeting Posts",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "A collection of greeting posts designed for social media - bold, clear, and built to stop the scroll."
+      },
+      {
+        "type": "p",
+        "text": "Each post in this set was crafted to carry a consistent visual identity while giving every piece its own moment."
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_greeting_posts/wish (2).webp",
+        "alt": "Greeting Posts - wish (2)",
+        "caption": "wish (2)"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_greeting_posts/wish (4).webp",
+        "alt": "Greeting Posts - wish (4)",
+        "caption": "wish (4)"
+      },
+      {
+        "type": "h2",
+        "text": "Designed for impact"
+      },
+      {
+        "type": "p",
+        "text": "From composition to typography, every detail is tuned for quick recognition and lasting impression across social feeds."
+      }
+    ],
+    "group": "social-posts"
+  },
+  {
+    "id": "karate-posts",
+    "number": "04",
+    "category": "Social Posts",
+    "title": "Karate Posts",
+    "deck": "Social media post designs from the karate posts collection.",
+    "author": "Thilina",
+    "date": "2026",
+    "readTime": "22 posts",
+    "image": "assets/images/Social Posts/_karate_posts/ADIDAS GREEN KARATE KUMITE ADILIGHT COMBO UNIFORM.webp",
+    "imageAlt": "Karate Posts",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "A collection of karate posts designed for social media - bold, clear, and built to stop the scroll."
+      },
+      {
+        "type": "p",
+        "text": "Each post in this set was crafted to carry a consistent visual identity while giving every piece its own moment."
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_karate_posts/Arawaza Rev X.webp",
+        "alt": "Karate Posts - Arawaza Rev X",
+        "caption": "Arawaza Rev X"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_karate_posts/Black Diamond (2).webp",
+        "alt": "Karate Posts - Black Diamond (2)",
+        "caption": "Black Diamond (2)"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_karate_posts/Black Diamond.webp",
+        "alt": "Karate Posts - Black Diamond",
+        "caption": "Black Diamond"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_karate_posts/KARATEGI TOKAIDO KUMITE MASTER K1 REVERSIBLE (2).webp",
+        "alt": "Karate Posts - KARATEGI TOKAIDO KUMITE MASTER K1 REVERSIBLE (2)",
+        "caption": "KARATEGI TOKAIDO KUMITE MASTER K1 REVERSIBLE (2)"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_karate_posts/KARATEGI TOKAIDO KUMITE MASTER K1 REVERSIBLE.webp",
+        "alt": "Karate Posts - KARATEGI TOKAIDO KUMITE MASTER K1 REVERSIBLE",
+        "caption": "KARATEGI TOKAIDO KUMITE MASTER K1 REVERSIBLE"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_karate_posts/KATA GI POST.webp",
+        "alt": "Karate Posts - KATA GI POST",
+        "caption": "KATA GI POST"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_karate_posts/POST.webp",
+        "alt": "Karate Posts - POST",
+        "caption": "POST"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_karate_posts/Shureido Kaminari X (2).webp",
+        "alt": "Karate Posts - Shureido Kaminari X (2)",
+        "caption": "Shureido Kaminari X (2)"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_karate_posts/Shureido Kaminari X.webp",
+        "alt": "Karate Posts - Shureido Kaminari X",
+        "caption": "Shureido Kaminari X"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_karate_posts/Shureido NW 3 (2).webp",
+        "alt": "Karate Posts - Shureido NW 3 (2)",
+        "caption": "Shureido NW 3 (2)"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_karate_posts/Shureido NW 3.webp",
+        "alt": "Karate Posts - Shureido NW 3",
+        "caption": "Shureido NW 3"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_karate_posts/Shureido WAZA (2).webp",
+        "alt": "Karate Posts - Shureido WAZA (2)",
+        "caption": "Shureido WAZA (2)"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_karate_posts/Shureido WAZA.webp",
+        "alt": "Karate Posts - Shureido WAZA",
+        "caption": "Shureido WAZA"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_karate_posts/Smai Kumate Gi (2).webp",
+        "alt": "Karate Posts - Smai Kumate Gi (2)",
+        "caption": "Smai Kumate Gi (2)"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_karate_posts/Smai Kumate Gi.webp",
+        "alt": "Karate Posts - Smai Kumate Gi",
+        "caption": "Smai Kumate Gi"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_karate_posts/Tokaido Kata (2).webp",
+        "alt": "Karate Posts - Tokaido Kata (2)",
+        "caption": "Tokaido Kata (2)"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_karate_posts/Tokaido Kata.webp",
+        "alt": "Karate Posts - Tokaido Kata",
+        "caption": "Tokaido Kata"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_karate_posts/ZERO GRAVITY POST.webp",
+        "alt": "Karate Posts - ZERO GRAVITY POST",
+        "caption": "ZERO GRAVITY POST"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_karate_posts/Zero Gravity (2).webp",
+        "alt": "Karate Posts - Zero Gravity (2)",
+        "caption": "Zero Gravity (2)"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_karate_posts/Zero Gravity.webp",
+        "alt": "Karate Posts - Zero Gravity",
+        "caption": "Zero Gravity"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_karate_posts/zero gravity new.webp",
+        "alt": "Karate Posts - zero gravity new",
+        "caption": "zero gravity new"
+      },
+      {
+        "type": "h2",
+        "text": "Designed for impact"
+      },
+      {
+        "type": "p",
+        "text": "From composition to typography, every detail is tuned for quick recognition and lasting impression across social feeds."
+      }
+    ],
+    "group": "social-posts"
+  },
+  {
+    "id": "olikro-posts",
+    "number": "05",
+    "category": "Social Posts",
+    "title": "Olikro Posts",
+    "deck": "Social media post designs from the olikro posts collection.",
+    "author": "Thilina",
+    "date": "2026",
+    "readTime": "10 posts",
+    "image": "assets/images/Social Posts/_olikro_posts/OLIKRO 777 BEIGE COLOR SOLE.webp",
+    "imageAlt": "Olikro Posts",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "A collection of olikro posts designed for social media - bold, clear, and built to stop the scroll."
+      },
+      {
+        "type": "p",
+        "text": "Each post in this set was crafted to carry a consistent visual identity while giving every piece its own moment."
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_olikro_posts/OLIKRO 777 SOLE.webp",
+        "alt": "Olikro Posts - OLIKRO 777 SOLE",
+        "caption": "OLIKRO 777 SOLE"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_olikro_posts/OLIKRO CHILDREN BEIGE SOLE.webp",
+        "alt": "Olikro Posts - OLIKRO CHILDREN BEIGE SOLE",
+        "caption": "OLIKRO CHILDREN BEIGE SOLE"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_olikro_posts/OLIKRO FLAT BEIGE COLOR.webp",
+        "alt": "Olikro Posts - OLIKRO FLAT BEIGE COLOR",
+        "caption": "OLIKRO FLAT BEIGE COLOR"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_olikro_posts/OLIKRO FLAT FREE SOLE SMALL SIZE.webp",
+        "alt": "Olikro Posts - OLIKRO FLAT FREE SOLE SMALL SIZE",
+        "caption": "OLIKRO FLAT FREE SOLE SMALL SIZE"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_olikro_posts/OLIKRO FLAT FREE SOLE.webp",
+        "alt": "Olikro Posts - OLIKRO FLAT FREE SOLE",
+        "caption": "OLIKRO FLAT FREE SOLE"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_olikro_posts/OLIKRO GOGO BEIGE SOLE.webp",
+        "alt": "Olikro Posts - OLIKRO GOGO BEIGE SOLE",
+        "caption": "OLIKRO GOGO BEIGE SOLE"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_olikro_posts/OLIKRO GOGO SOLE.webp",
+        "alt": "Olikro Posts - OLIKRO GOGO SOLE",
+        "caption": "OLIKRO GOGO SOLE"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_olikro_posts/OLIKRO SHEET BEIGE.webp",
+        "alt": "Olikro Posts - OLIKRO SHEET BEIGE",
+        "caption": "OLIKRO SHEET BEIGE"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Social Posts/_olikro_posts/OLIKRO SHEET.webp",
+        "alt": "Olikro Posts - OLIKRO SHEET",
+        "caption": "OLIKRO SHEET"
+      },
+      {
+        "type": "h2",
+        "text": "Designed for impact"
+      },
+      {
+        "type": "p",
+        "text": "From composition to typography, every detail is tuned for quick recognition and lasting impression across social feeds."
+      }
+    ],
+    "group": "social-posts"
+  },
+  {
+    "id": "promotional-posts",
+    "number": "06",
+    "category": "Social Posts",
+    "title": "Promotional Posts",
+    "deck": "Social media post designs from the promotional posts collection.",
+    "author": "Thilina",
+    "date": "2026",
+    "readTime": "1 posts",
+    "image": "assets/images/Social Posts/_promotional_posts/POST_PRO.webp",
+    "imageAlt": "Promotional Posts",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "A collection of promotional posts designed for social media - bold, clear, and built to stop the scroll."
+      },
+      {
+        "type": "p",
+        "text": "Each post in this set was crafted to carry a consistent visual identity while giving every piece its own moment."
+      },
+      {
+        "type": "h2",
+        "text": "Designed for impact"
+      },
+      {
+        "type": "p",
+        "text": "From composition to typography, every detail is tuned for quick recognition and lasting impression across social feeds."
+      }
+    ],
+    "group": "social-posts"
+  },
+  {
+    "id": "product-labels",
+    "number": "07",
+    "category": "Product Labels",
+    "title": "Product Labels",
+    "deck": "Print and packaging label designs that stand out on the shelf.",
+    "author": "Thilina",
+    "date": "2026",
+    "readTime": "1 project",
+    "image": "assets/images/Product Labels/story-02.webp",
+    "imageAlt": "Product label design",
+    "group": "work",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "Product labels designed to be noticed - clear, tactile, and built for the shelf."
+      },
+      {
+        "type": "p",
+        "text": "Each label balances information, brand character, and print craft so the product feels considered before it is even picked up."
+      },
+      {
+        "type": "h2",
+        "text": "Made to be held"
+      },
+      {
+        "type": "p",
+        "text": "From material choices to typography, every decision is tested at the size it will actually be seen."
+      }
     ]
   },
   {
-    id: 'quiet-objects',
-    number: '02',
-    category: 'Identity',
-    title: 'In Praise of Quiet Objects',
-    deck: 'A well-made thing does not shout. It earns attention slowly, and keeps it.',
-    author: 'Thilina',
-    date: '19 January 2026',
-    readTime: '6 min read',
-    image: 'assets/images/story-02.webp',
-    imageAlt: 'Printed design work from the studio',
-    blocks: [
-      { type: 'lead', text: 'An object can be noticed without demanding attention. The weight of a card, the grain of a tag, the way ink sits slightly above the surface of paper — these are small sensations, but they are the ones we remember.' },
-      { type: 'p', text: 'Our invitation and stationery work begins with that physical truth. Before a layout is final, we think about the hand that will hold it. Something that is meant to be kept should feel worth keeping.' },
-      { type: 'h2', text: 'Design for the hand' },
-      { type: 'p', text: 'Digital work taught us immediacy. Print taught us patience. A screen rewards the brightest thing on it; paper rewards the most considered. When a piece can be folded, pocketed or placed on a desk, every decision becomes more permanent.' },
-      { type: 'quote', text: 'Quiet is not the absence of character. It is character that does not need to raise its voice.', cite: 'From the studio notes' },
-      { type: 'image', src: 'assets/images/gallery-02.webp', alt: 'Invitation design from the archive', caption: 'Invitation suite: restraint applied to paper, type and spacing.' },
-      { type: 'p', text: 'The colour palette stays close to ink, warm neutral and a single metallic accent. Not because it is safe, but because it gives the content the leading role. The design frames the moment; it does not compete with it.' },
-      { type: 'h2', text: 'What stays after the event' },
-      { type: 'p', text: 'An invitation is read once and kept for years. That asymmetry is worth designing for. We use proportions that photograph well, typography that survives a quick glance, and details that reward a second look years later.' },
-      { type: 'p', text: 'The result is a set of objects that feel less like announcements and more like keepsakes — quiet, precise, and entirely at ease in the hand.' }
+    "id": "banners",
+    "number": "08",
+    "category": "Banners",
+    "title": "Banners",
+    "deck": "Digital and display banner designs that command attention.",
+    "author": "Thilina",
+    "date": "2026",
+    "readTime": "1 project",
+    "image": "assets/images/Banners/story-03.webp",
+    "imageAlt": "Banner design",
+    "group": "work",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "Banners designed to command attention in a glance - bold hierarchy, clear message, confident color."
+      },
+      {
+        "type": "p",
+        "text": "Whether for digital display or print, each banner is built to communicate fast and look sharp."
+      },
+      {
+        "type": "h2",
+        "text": "Bold by design"
+      },
+      {
+        "type": "p",
+        "text": "Strong composition and deliberate restraint make the message land without noise."
+      }
     ]
   },
   {
-    id: 'studio-restraint',
-    number: '03',
-    category: 'Process',
-    title: 'A Studio Built on Restraint',
-    deck: 'On removing until only the essential remains — and the discipline that takes.',
-    author: 'Thilina',
-    date: '26 January 2026',
-    readTime: '5 min read',
-    image: 'assets/images/story-03.webp',
-    imageAlt: 'Studio design composition',
-    blocks: [
-      { type: 'lead', text: 'The most common request in a creative studio is “can we try one more version?” The most valuable answer is often “what if we tried one less?”' },
-      { type: 'p', text: 'Restraint is a practice, not a style. It means setting limits before the work begins: one idea at a time, one type family, one moment of emphasis. Limits are not the enemy of imagination. They are the shape imagination pushes against.' },
-      { type: 'h2', text: 'Working in small batches' },
-      { type: 'p', text: 'The studio takes on a small number of projects each month. That choice is deliberate. It leaves room for the conversations that happen after the first brief, where the real project is usually hiding.' },
-      { type: 'quote', text: 'Every element must earn its place. Beauty that needs explaining is not finished.', cite: 'Studio principle' },
-      { type: 'list', items: ['One clear idea per piece.', 'A palette chosen for meaning, not habit.', 'A final pass that removes rather than adds.', 'A day away from the work before delivery.'] },
-      { type: 'image', src: 'assets/images/gallery-01.webp', alt: 'Visual study from the studio', caption: 'Visual study: the space between elements carries as much meaning as the elements themselves.' },
-      { type: 'h2', text: 'The discipline of less' },
-      { type: 'p', text: 'It is easy to make something rich. It is considerably harder to make something clear. Our process is a long series of small subtractions until the work can stand on its own without support.' },
-      { type: 'p', text: 'What remains is rarely spectacular on first encounter. It is simply right — and that, in the end, is the more difficult thing to achieve.' }
+    "id": "wedding-cards",
+    "number": "09",
+    "category": "Wedding Cards",
+    "title": "Wedding Cards",
+    "deck": "Wedding stationery crafted with care and lasting elegance.",
+    "author": "Thilina",
+    "date": "2026",
+    "readTime": "1 project",
+    "image": "assets/images/Wedding Cards/story-04.webp",
+    "imageAlt": "Wedding card design",
+    "group": "work",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "Wedding cards made to be kept - quiet, elegant, and personal."
+      },
+      {
+        "type": "p",
+        "text": "Each piece is designed around the moment it represents, with careful typography, spacing, and print detail."
+      },
+      {
+        "type": "h2",
+        "text": "Keepsakes, not just invites"
+      },
+      {
+        "type": "p",
+        "text": "The goal is a card that feels worth holding onto long after the day has passed."
+      }
     ]
   },
   {
-    id: 'color-considered',
-    number: '04',
-    category: 'Palette',
-    title: 'Colour, Considered',
-    deck: 'Gold, ink and paper: the quiet vocabulary at the heart of the studio.',
-    author: 'Thilina',
-    date: '2 February 2026',
-    readTime: '7 min read',
-    image: 'assets/images/story-04.webp',
-    imageAlt: 'Colour-focused graphic design work',
-    blocks: [
-      { type: 'lead', text: 'Colour is the fastest way to set a mood and the easiest thing to get wrong. A shade that feels luxurious on a screen can look ordinary in print; a tone that reads as calm in daylight can turn cold at night.' },
-      { type: 'p', text: 'Our answer has been to build a small vocabulary and learn it deeply. Near-black, warm paper, a restrained gold and an occasional flash of colour with a reason to exist.' },
-      { type: 'h2', text: 'Why gold works' },
-      { type: 'p', text: 'Gold carries associations of craft, ceremony and permanence. Used across an entire surface it becomes loud. Used as a single line, a rule or a glint in a logo, it becomes a signal — something the eye is invited to find.' },
-      { type: 'quote', text: 'An accent is a promise that the rest of the design will stay out of its way.', cite: 'Palette note' },
-      { type: 'image', src: 'assets/images/gallery-04.webp', alt: 'Hang tag designs using a restrained palette', caption: 'Hang tags: a single metallic accent against an otherwise quiet surface.' },
-      { type: 'p', text: 'We pair it with deep charcoal rather than pure black. That small warmth makes the contrast feel like a conversation instead of a command.' },
-      { type: 'h2', text: 'A palette with a purpose' },
-      { type: 'p', text: 'Every colour in a piece should have a job: to guide, to signal, to hold attention or to create calm. When we can describe that job in one sentence, the colour stays. When we cannot, it goes.' },
-      { type: 'p', text: 'The result is work that feels cohesive across formats — social posts, tags, cards and apparel — because the decision behind each colour is the same.' }
+    "id": "brand-details",
+    "number": "10",
+    "category": "Brand Details",
+    "title": "Brand Details",
+    "deck": "Identity and print details that give brands a distinct voice.",
+    "author": "Thilina",
+    "date": "2026",
+    "readTime": "1 project",
+    "image": "assets/images/Brand Details/story-05.webp",
+    "imageAlt": "Brand detail design",
+    "group": "work",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "Brand details that make an identity feel complete - consistent, considered, and unmistakable."
+      },
+      {
+        "type": "p",
+        "text": "From small print pieces to identity touchpoints, the details are where a brand becomes real."
+      },
+      {
+        "type": "h2",
+        "text": "Consistency with character"
+      },
+      {
+        "type": "p",
+        "text": "Every element earns its place by reinforcing the same clear visual language."
+      }
     ]
   },
   {
-    id: 'the-paper-test',
-    number: '05',
-    category: 'Material',
-    title: 'The Paper Test',
-    deck: 'Why the first physical proof still decides more than any screen could.',
-    author: 'Thilina',
-    date: '9 February 2026',
-    readTime: '4 min read',
-    image: 'assets/images/gallery-03.webp',
-    imageAlt: 'Apparel design from the studio archive',
-    blocks: [
-      { type: 'lead', text: 'A design is not finished on a screen. It is finished when it has been printed, held, turned over and looked at again in ordinary light.' },
-      { type: 'p', text: 'We call that the paper test. It is deliberately unglamorous: a proof, a pair of hands, and a willingness to notice that something which looked perfect at 100% on a monitor now feels slightly too heavy.' },
-      { type: 'h2', text: 'What the proof reveals' },
-      { type: 'p', text: 'Paper shows you the truth about weight. Thin type becomes fragile. Tight spacing becomes crowded. A gold detail that shimmered on glass becomes a flat patch of colour. None of this is a failure; it is information arriving at exactly the right time.' },
-      { type: 'quote', text: 'The material always has the final word. Our job is to ask the right questions early.', cite: 'Studio note' },
-      { type: 'image', src: 'assets/images/gallery-05.webp', alt: 'Visiting card proofs from the studio', caption: 'Proofs in progress: a chance to catch what the screen could not show.' },
-      { type: 'p', text: 'Once the proof passes, the work changes hands. It becomes an object in the world, doing the quiet job it was designed to do. That handover is the most satisfying part of the process.' }
-    ]
-  },
-  {
-    id: 'making-it-last',
-    number: '06',
-    category: 'Perspective',
-    title: 'Making It Last',
-    deck: 'On building work that still feels considered long after the moment it was made for.',
-    author: 'Thilina',
-    date: '16 February 2026',
-    readTime: '6 min read',
-    image: 'assets/images/gallery-06.webp',
-    imageAlt: 'Celebration poster design from the wish series',
-    blocks: [
-      { type: 'lead', text: 'Trends are useful because they tell us where attention is. They are dangerous because they tell us where attention was. Work built only for the present moment rarely survives the next one.' },
-      { type: 'p', text: 'The pieces we are proudest of share a quality that is difficult to schedule: they were made without an expiry date in mind. Their structure is simple, their decisions are deliberate, and their beauty does not depend on being new.' },
-      { type: 'h2', text: 'Three habits for longevity' },
-      { type: 'list', items: ['Choose a clear idea over a clever effect.', 'Use a visual language you can still defend in five years.', 'Treat every detail as if someone will look closely, because someone will.'] },
-      { type: 'quote', text: 'The goal is not to be noticed once. It is to be worth noticing again.', cite: 'Closing note, Issue 01' },
-      { type: 'image', src: 'assets/images/story-06.webp', alt: 'Studio social design', caption: 'From the wish series: a small moment made with lasting care.' },
-      { type: 'p', text: 'This is why the studio keeps returning to the same essentials — balance, restraint, material awareness and a palette that knows its place. They are not a formula. They are a way of caring about the future of the work.' },
-      { type: 'p', text: 'If something we make is still useful, still calm and still worth keeping years from now, then the time spent removing everything unnecessary was time well spent.' }
+    "id": "digital-graphics",
+    "number": "11",
+    "category": "Digital Graphics",
+    "title": "Digital Graphics",
+    "deck": "Digital art and social graphics made to stand out.",
+    "author": "Thilina",
+    "date": "2026",
+    "readTime": "1 project",
+    "image": "assets/images/Digital Graphics/story-06.webp",
+    "imageAlt": "Digital graphic design",
+    "group": "work",
+    "blocks": [
+      {
+        "type": "lead",
+        "text": "Digital graphics built for screens - vibrant, sharp, and ready to share."
+      },
+      {
+        "type": "p",
+        "text": "Each piece is composed for digital contexts where clarity and impact have to happen fast."
+      },
+      {
+        "type": "h2",
+        "text": "Made for the feed"
+      },
+      {
+        "type": "p",
+        "text": "Bold visuals, clean type, and purposeful color make the work pop without losing craft."
+      }
     ]
   }
 ];
