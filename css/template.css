@@ -437,12 +437,13 @@ input:focus, select:focus, textarea:focus { transform: translate(-2px, -2px); bo
 
 @media (max-width: 680px) {
   html { scroll-padding-top: 82px; }
-  .nav { top: 10px; height: 60px; width: calc(100% - 20px); }
+  .nav { top: 10px; height: 60px; width: calc(100% - 20px); gap: 8px; padding: 0 8px; }
   .nav-links { position: absolute; top: 62px; left: -2px; right: -2px; display: none; flex-direction: column; align-items: flex-start; gap: 16px; padding: 20px; background: var(--bg); border: 2px solid var(--ink); box-shadow: 5px 5px 0 var(--ink); }
   .nav-open .nav-links { display: flex; }
   .nav-links a { font-size: 0.95rem; opacity: 1; }
-  .menu-toggle { display: flex; }
-  .nav-cta { padding: 8px 10px; }
+  .menu-toggle { display: flex; flex: 0 0 auto; }
+  .logo-text { font-size: 0.82rem; letter-spacing: 0.04em; }
+  .nav-cta { flex: 0 0 auto; padding: 8px; gap: 4px; font-size: 0.68rem; }
   .chapter { padding: 96px 18px; }
   .hero { padding-top: 110px; }
   .hero-title { font-size: clamp(3.9rem, 16vw, 6.5rem); }
@@ -662,4 +663,8 @@ textarea,
   .install-app { left: 14px; bottom: 14px; padding: 12px; }
   .install-app span { display: none; }
   .pwa-tip { left: 14px; bottom: 70px; }
+}
+
+@media (max-width: 350px) {
+  .logo-text { display: none; }
 }
