@@ -2,7 +2,7 @@
   Leonardo Graphics & Artworks — service worker
   Bump CACHE_NAME whenever the site is updated so old assets are replaced.
 */
-const CACHE_NAME = "leonardo-pwa-v4";
+const CACHE_NAME = "leonardo-pwa-v5";
 const OFFLINE_PAGE = "./index.html";
 
 const CORE_ASSETS = [
