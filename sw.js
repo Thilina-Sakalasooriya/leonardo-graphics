@@ -2,7 +2,7 @@
   Leonardo Graphics & Artworks — service worker
   Bump CACHE_NAME whenever the site is updated so old assets are replaced.
 */
-const CACHE_NAME = "leonardo-pwa-v1";
+const CACHE_NAME = "leonardo-pwa-v4";
 const OFFLINE_PAGE = "./index.html";
 
 const CORE_ASSETS = [
@@ -115,6 +115,26 @@ self.addEventListener("fetch", event => {
     return;
   }
 
+  // Styles, scripts and the manifest: network first so updates show up
+  // immediately, with the cached copy as the offline fallback.
+  if (sameOrigin && /\.(?:css|js|webmanifest)$/i.test(url.pathname)) {
+    event.respondWith((async () => {
+      const cache = await caches.open(CACHE_NAME);
+      const key = cacheKey(request);
+      try {
+        const response = await fetch(request);
+        if (response && response.ok) cache.put(key, response.clone());
+        return response;
+      } catch {
+        return (
+          (await cache.match(key)) ||
+          new Response("", { status: 504, statusText: "Offline" })
+        );
+      }
+    })());
+    return;
+  }
+
   // Static assets: serve from cache and refresh CSS/JS in the background.
   event.respondWith((async () => {
     const cache = await caches.open(CACHE_NAME);
@@ -122,13 +142,6 @@ self.addEventListener("fetch", event => {
     const cached = await cache.match(key);
 
     if (cached) {
-      if (sameOrigin && /\.(?:css|js|webmanifest)$/i.test(url.pathname)) {
-        fetch(request)
-          .then(response => {
-            if (response && response.ok) cache.put(key, response.clone());
-          })
-          .catch(() => {});
-      }
       return cached;
     }
 
