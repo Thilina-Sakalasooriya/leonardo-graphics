@@ -2,7 +2,7 @@
   Leonardo Graphics & Artworks — service worker
   Bump CACHE_NAME whenever the site is updated so old assets are replaced.
 */
-const CACHE_NAME = "leonardo-pwa-v5";
+const CACHE_NAME = "leonardo-pwa-v7";
 const OFFLINE_PAGE = "./index.html";
 
 const CORE_ASSETS = [
@@ -26,16 +26,24 @@ const CORE_ASSETS = [
   "./assets/images/mark.webp",
   "./assets/images/editor.webp",
   "./assets/images/my-banner.png",
-  "./assets/images/gallery-01.webp",
-  "./assets/images/gallery-02.webp",
-  "./assets/images/gallery-03.webp",
-  "./assets/images/gallery-05.webp",
-  "./assets/images/gallery-06.webp",
-  "./assets/images/story-02.webp",
-  "./assets/images/story-03.webp",
-  "./assets/images/story-04.webp",
-  "./assets/images/story-05.webp",
-  "./assets/images/story-06.webp"
+  "./assets/images/Banners/rain_fire.webp",
+  "./assets/images/Banners/selan_bank.webp",
+  "./assets/images/Logo/logo_1.webp",
+  "./assets/images/Logo/logo_2.webp",
+  "./assets/images/Logo/logo_3.webp",
+  "./assets/images/Logo/logo_4.webp",
+  "./assets/images/Logo/logo_5.webp",
+  "./assets/images/Visiting Card/cr.webp",
+  "./assets/images/Visiting Card/mkf.webp",
+  "./assets/images/Visiting Card/tripura.webp",
+  "./assets/images/Wedding Cards/wedding cards.webp",
+  "./assets/images/Wedding Cards/wedding.webp",
+  "./assets/images/Wedding Cards/weddingcard1.webp",
+  "./assets/images/Social Posts/_blue_biz_potsts/NEW POST.webp",
+  "./assets/images/Social Posts/_class_posts/POST_3.webp",
+  "./assets/images/Social Posts/_greeting_posts/wish (1).webp",
+  "./assets/images/Social Posts/_karate_posts/POST.webp",
+  "./assets/images/Product Labels/_kadurasa_Treackle/label.webp"
 ];
 
 self.addEventListener("install", event => {

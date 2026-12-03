@@ -293,16 +293,25 @@
       "assets/images/Product Labels/_soap/card2.webp"
     ],
     "assets/images/Banners": [
-      "assets/images/Banners/story-03.webp"
+      "assets/images/Banners/rain_fire.webp",
+      "assets/images/Banners/selan_bank.webp"
     ],
     "assets/images/Wedding Cards": [
-      "assets/images/Wedding Cards/story-04.webp"
+      "assets/images/Wedding Cards/wedding cards.webp",
+      "assets/images/Wedding Cards/wedding.webp",
+      "assets/images/Wedding Cards/weddingcard1.webp"
     ],
-    "assets/images/Brand Details": [
-      "assets/images/Brand Details/story-05.webp"
+    "assets/images/Logo": [
+      "assets/images/Logo/logo_1.webp",
+      "assets/images/Logo/logo_2.webp",
+      "assets/images/Logo/logo_3.webp",
+      "assets/images/Logo/logo_4.webp",
+      "assets/images/Logo/logo_5.webp"
     ],
-    "assets/images/Digital Graphics": [
-      "assets/images/Digital Graphics/story-06.webp"
+    "assets/images/Visiting Card": [
+      "assets/images/Visiting Card/cr.webp",
+      "assets/images/Visiting Card/mkf.webp",
+      "assets/images/Visiting Card/tripura.webp"
     ]
   };
 

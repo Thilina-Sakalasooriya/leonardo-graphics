@@ -268,10 +268,10 @@ p { line-height: 1.65; }
 @keyframes slideDrift { from { transform: scale(1) translate3d(0, 0, 0); } to { transform: scale(1.05) translate3d(-1%, -1%, 0); } }
 .work-art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0.28), rgba(0,0,0,0.12) 50%, rgba(0,0,0,0.55)); pointer-events: none; z-index: 1; }
 .work-art i { position: absolute; top: 12px; right: 14px; z-index: 2; font-family: var(--mono-font); font-style: normal; color: #fff; }
-/* Gallery grid: square 1:1 cards; slideshow images fill the square */
+/* Gallery grid: square 1:1 cards, full artwork visible, no crop or hover zoom */
 .journal-grid .work-art { width: 100%; height: auto; aspect-ratio: 1 / 1; }
-.journal-grid .work-art img:not(.slide) { width: 100%; height: 100%; max-width: 100%; max-height: 100%; object-fit: cover; object-position: center; transform: none !important; }
-.journal-grid .work-art .slide { object-fit: cover; object-position: center; }
+.journal-grid .work-art img:not(.slide) { width: 100%; height: 100%; max-width: 100%; max-height: 100%; object-fit: contain; object-position: center; transform: none !important; }
+.journal-grid .work-art .slide { object-fit: contain; object-position: center; }
 .journal-grid .work-art::after { display: none; }
 .journal-grid .work-card:hover .work-art img:not(.slide),
 .journal-grid .work-card:focus-visible .work-art img:not(.slide) { transform: none !important; }

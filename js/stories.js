@@ -500,8 +500,8 @@ window.PORTFOLIO_STORIES = [
     "deck": "Digital and display banner designs that command attention.",
     "author": "Thilina",
     "date": "2026",
-    "readTime": "1 project",
-    "image": "assets/images/Banners/story-03.webp",
+    "readTime": "2 banners",
+    "image": "assets/images/Banners/rain_fire.webp",
     "imageAlt": "Banner design",
     "group": "work",
     "blocks": [
@@ -512,6 +512,18 @@ window.PORTFOLIO_STORIES = [
       {
         "type": "p",
         "text": "Whether for digital display or print, each banner is built to communicate fast and look sharp."
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Banners/rain_fire.webp",
+        "alt": "Banners - Rain Fire",
+        "caption": "Rain Fire"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Banners/selan_bank.webp",
+        "alt": "Banners - Selan Bank",
+        "caption": "Selan Bank"
       },
       {
         "type": "h2",
@@ -531,8 +543,8 @@ window.PORTFOLIO_STORIES = [
     "deck": "Wedding stationery crafted with care and lasting elegance.",
     "author": "Thilina",
     "date": "2026",
-    "readTime": "1 project",
-    "image": "assets/images/Wedding Cards/story-04.webp",
+    "readTime": "3 cards",
+    "image": "assets/images/Wedding Cards/wedding cards.webp",
     "imageAlt": "Wedding card design",
     "group": "work",
     "blocks": [
@@ -545,6 +557,24 @@ window.PORTFOLIO_STORIES = [
         "text": "Each piece is designed around the moment it represents, with careful typography, spacing, and print detail."
       },
       {
+        "type": "image",
+        "src": "assets/images/Wedding Cards/wedding cards.webp",
+        "alt": "Wedding Cards - wedding cards",
+        "caption": "Wedding cards"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Wedding Cards/wedding.webp",
+        "alt": "Wedding Cards - wedding invitation",
+        "caption": "Wedding invitation"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Wedding Cards/weddingcard1.webp",
+        "alt": "Wedding Cards - wedding card",
+        "caption": "Wedding card"
+      },
+      {
         "type": "h2",
         "text": "Keepsakes, not just invites"
       },
@@ -555,25 +585,55 @@ window.PORTFOLIO_STORIES = [
     ]
   },
   {
-    "id": "brand-details",
+    "id": "logos",
     "number": "10",
-    "category": "Brand Details",
-    "title": "Brand Details",
-    "deck": "Identity and print details that give brands a distinct voice.",
+    "category": "Logos",
+    "title": "Logos",
+    "deck": "Identity marks that give a brand a clear, memorable voice.",
     "author": "Thilina",
     "date": "2026",
-    "readTime": "1 project",
-    "image": "assets/images/Brand Details/story-05.webp",
-    "imageAlt": "Brand detail design",
+    "readTime": "5 logos",
+    "image": "assets/images/Logo/logo_1.webp",
+    "imageAlt": "Logo design",
     "group": "work",
     "blocks": [
       {
         "type": "lead",
-        "text": "Brand details that make an identity feel complete - consistent, considered, and unmistakable."
+        "text": "Logo marks built to feel complete - simple, considered, and unmistakable at any size."
       },
       {
         "type": "p",
-        "text": "From small print pieces to identity touchpoints, the details are where a brand becomes real."
+        "text": "Each concept starts with the brand's character and is refined until the mark works everywhere it needs to live."
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Logo/logo_1.webp",
+        "alt": "Logos - logo 1",
+        "caption": "Logo 01"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Logo/logo_2.webp",
+        "alt": "Logos - logo 2",
+        "caption": "Logo 02"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Logo/logo_3.webp",
+        "alt": "Logos - logo 3",
+        "caption": "Logo 03"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Logo/logo_4.webp",
+        "alt": "Logos - logo 4",
+        "caption": "Logo 04"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Logo/logo_5.webp",
+        "alt": "Logos - logo 5",
+        "caption": "Logo 05"
       },
       {
         "type": "h2",
@@ -586,33 +646,51 @@ window.PORTFOLIO_STORIES = [
     ]
   },
   {
-    "id": "digital-graphics",
+    "id": "visiting-cards",
     "number": "11",
-    "category": "Digital Graphics",
-    "title": "Digital Graphics",
-    "deck": "Digital art and social graphics made to stand out.",
+    "category": "Visiting Cards",
+    "title": "Visiting Cards",
+    "deck": "Visiting card designs that make a first impression feel considered.",
     "author": "Thilina",
     "date": "2026",
-    "readTime": "1 project",
-    "image": "assets/images/Digital Graphics/story-06.webp",
-    "imageAlt": "Digital graphic design",
+    "readTime": "3 cards",
+    "image": "assets/images/Visiting Card/cr.webp",
+    "imageAlt": "Visiting card design",
     "group": "work",
     "blocks": [
       {
         "type": "lead",
-        "text": "Digital graphics built for screens - vibrant, sharp, and ready to share."
+        "text": "Visiting cards designed to be kept - clean layouts, confident type, and a clear sense of identity."
       },
       {
         "type": "p",
-        "text": "Each piece is composed for digital contexts where clarity and impact have to happen fast."
+        "text": "Each card balances information and personality so the first handshake carries the brand with it."
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Visiting Card/cr.webp",
+        "alt": "Visiting Cards - cr",
+        "caption": "CR"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Visiting Card/mkf.webp",
+        "alt": "Visiting Cards - mkf",
+        "caption": "MKF"
+      },
+      {
+        "type": "image",
+        "src": "assets/images/Visiting Card/tripura.webp",
+        "alt": "Visiting Cards - tripura",
+        "caption": "Tripura"
       },
       {
         "type": "h2",
-        "text": "Made for the feed"
+        "text": "Details you can hand over"
       },
       {
         "type": "p",
-        "text": "Bold visuals, clean type, and purposeful color make the work pop without losing craft."
+        "text": "Good card design makes the brand feel real the moment it leaves your hand."
       }
     ]
   }
