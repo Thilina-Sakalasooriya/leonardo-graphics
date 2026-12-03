@@ -1,0 +1,59 @@
+{
+  "id": "./",
+  "name": "Leonardo Graphics & Artworks",
+  "short_name": "Leonardo",
+  "description": "Portfolio of Leonardo Graphics & Artworks — posts, product labels, banners, wedding cards, logos and brand details made in Sri Lanka.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui", "browser"],
+  "background_color": "#f6f2ec",
+  "theme_color": "#f6f2ec",
+  "categories": ["business", "design", "portfolio"],
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/icons/maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "assets/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "View the gallery",
+      "short_name": "Gallery",
+      "url": "./index.html#gallery"
+    },
+    {
+      "name": "Browse packages",
+      "short_name": "Packages",
+      "url": "./index.html#packages"
+    },
+    {
+      "name": "Contact the studio",
+      "short_name": "Contact",
+      "url": "./index.html#contact"
+    }
+  ]
+}
